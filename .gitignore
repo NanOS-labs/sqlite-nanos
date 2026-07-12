@@ -1,0 +1,6 @@
+*.nxe
+*.ndl
+*.ndl.a
+*.o
+*.a
+.DS_Store
